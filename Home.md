@@ -18,5 +18,10 @@ RetrainInceptionModel outputs
 
 ![](https://github.com/SireeshaKeesara/bda_project/blob/master/RetrainInceptionModel/Screenshots/Screenshot%20from%202019-02-21%2021-15-47.png)
 
+SIFT Images for Baseball
+
+![](https://github.com/SireeshaKeesara/bda_project/blob/master/RetrainInceptionModel/Screenshots/Screenshot%20from%202019-02-21%2021-15-47.png)
+
+![](https://github.com/SireeshaKeesara/bda_project/blob/master/RetrainInceptionModel/Screenshots/Screenshot%20from%202019-02-21%2021-15-47.png)
 
 
