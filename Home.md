@@ -3,7 +3,8 @@
 ### **Arumugam,Kavin Kumar**
 ### **Kambarami,Tonderai**
 
-For Project increment 1 we have applied nlp techniques on the flick 8k dataset to get the image statics for the desired soccer, baseball and football categories. And also applied
+For Project increment 1 we have applied nlp techniques on the flick 8k dataset to get the image statics for the desired soccer, baseball and football categories. And also applied RetrainedInceptionModel on the sports dataset to get the validation accuracy in total and for each dataset.
+Below is the screenshot for 
 ![](https://github.com/SireeshaKeesara/bda_project/blob/master/VideoParser.PNG)
 
 
